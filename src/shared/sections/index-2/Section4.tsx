@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import RevealText from "@/shared/effects/RevealText";
 
 const ARROW_SVG = (
@@ -16,7 +17,7 @@ const SERVICES = [
             "End-to-end automated business pipelines, webhook integrations, and CRM syncing. Repetitive work moves off your team's plate and runs on its own.",
         listLeft: ["Business Pipelines", "Webhook Integrations", "CRM Syncing"],
         listRight: ["Automated Email Notifications", "Custom Triggers"],
-        image: "/assets/imgs/tech/workflow.svg",
+        image: asset("/assets/imgs/tech/workflow.svg"),
         itemClass: "pb-40",
     },
     {
@@ -25,7 +26,7 @@ const SERVICES = [
             "Autonomous AI assistants connected to Google Workspace, email, and internal company data, so they can act on real information instead of guessing.",
         listLeft: ["Autonomous AI Assistants", "Google Workspace", "Email"],
         listRight: ["Internal Company Data", "MCP Connections"],
-        image: "/assets/imgs/tech/agents.svg",
+        image: asset("/assets/imgs/tech/agents.svg"),
         itemClass: "pb-40",
     },
     {
@@ -34,7 +35,7 @@ const SERVICES = [
             "Custom AI tools, prompt engineering, and fast web prototypes built with vibe coding, so you can test an idea before committing to a big build.",
         listLeft: ["Custom AI Tools", "Prompt Engineering", "Web Prototypes"],
         listRight: ["Vibe Coding", "Fast Iteration"],
-        image: "/assets/imgs/tech/mvp.svg",
+        image: asset("/assets/imgs/tech/mvp.svg"),
         itemClass: "pb-50",
     },
 ];

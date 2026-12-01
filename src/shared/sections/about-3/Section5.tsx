@@ -1,17 +1,18 @@
+import { asset } from "@/shared/asset";
 // About 3 Section 5 - Gallery (3 columns, parallax-style data-speed)
 
 const COLUMNS = [
     {
         dataSpeed: ".1",
-        images: [1, 2, 3, 4, 5, 6].map((n) => `/assets/imgs/tech/tile-${n}.svg`),
+        images: [1, 2, 3, 4, 5, 6].map((n) => asset(`/assets/imgs/tech/tile-${n}.svg`)),
     },
     {
         dataSpeed: ".8",
-        images: [4, 5, 6, 1, 2, 3].map((n) => `/assets/imgs/tech/tile-${n}.svg`),
+        images: [4, 5, 6, 1, 2, 3].map((n) => asset(`/assets/imgs/tech/tile-${n}.svg`)),
     },
     {
         dataSpeed: ".1",
-        images: [3, 6, 1, 5, 2, 4].map((n) => `/assets/imgs/tech/tile-${n}.svg`),
+        images: [3, 6, 1, 5, 2, 4].map((n) => asset(`/assets/imgs/tech/tile-${n}.svg`)),
     },
 ];
 

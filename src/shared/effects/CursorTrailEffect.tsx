@@ -1,9 +1,10 @@
+import { asset } from "@/shared/asset";
 import { useEffect } from "react";
 
 export default function CursorTrailEffect() {
   useEffect(() => {
     const script = document.createElement("script");
-    script.src = "/assets/scripts/cursor-trail.js";
+    script.src = asset("/assets/scripts/cursor-trail.js");
     script.async = true;
     document.body.appendChild(script);
 

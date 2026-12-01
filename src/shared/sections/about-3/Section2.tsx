@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import RevealText from "@/shared/effects/RevealText";
 import ContactButtons from "@/shared/elements/ContactButtons";
 
@@ -23,7 +24,7 @@ const PLUS_ICON = (
 
 const PROCESS_ITEMS = [
     {
-        img: "/assets/imgs/tech/map.svg",
+        img: asset("/assets/imgs/tech/map.svg"),
         alt: "Map the Process",
         num: "01",
         title: "Map the Process",
@@ -32,7 +33,7 @@ const PROCESS_ITEMS = [
         desc: "I start by understanding how your business runs today: the tools you use, the manual steps that eat your time, and the outcome you want. That clarity decides what is worth automating.",
     },
     {
-        img: "/assets/imgs/tech/design.svg",
+        img: asset("/assets/imgs/tech/design.svg"),
         alt: "Design the System",
         num: "02",
         title: "Design the System",
@@ -41,7 +42,7 @@ const PROCESS_ITEMS = [
         desc: "I architect the automation or agent: triggers, data sources, integrations, and hand-offs. You see the plan before anything gets built.",
     },
     {
-        img: "/assets/imgs/tech/build.svg",
+        img: asset("/assets/imgs/tech/build.svg"),
         alt: "Build & Test",
         num: "03",
         title: "Build & Test",
@@ -50,7 +51,7 @@ const PROCESS_ITEMS = [
         desc: "I build with n8n, Claude, and MCP, then test the workflow against real-world edge cases so it keeps running when inputs get messy.",
     },
     {
-        img: "/assets/imgs/tech/launch.svg",
+        img: asset("/assets/imgs/tech/launch.svg"),
         alt: "Launch & Improve",
         num: "04",
         title: "Launch & Improve",

@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 import { CONTACT, WHATSAPP_ICON_PATH } from "@/shared/contact";
 import { OffcanvasMenuMount } from "@/shared/mobile-menu/MobileMenuCloneContext";
@@ -147,7 +148,7 @@ export default function SideBar({ open, hamburgerOpen, onClose }: SideBarProps) 
             <div className="sec-2-home-5__avatars-row d-flex gap-2">
               {TILES.map((name) => (
                 <div key={name} className="sec-2-home-5__avatar-sm at-offcanvas-gallery-img">
-                  <img className="img-cover" src={`/assets/imgs/tech/${name}.svg`} alt="" width={80} height={80} />
+                  <img className="img-cover" src={asset(`/assets/imgs/tech/${name}.svg`)} alt="" width={80} height={80} />
                 </div>
               ))}
             </div>

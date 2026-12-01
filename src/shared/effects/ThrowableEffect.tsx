@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { useEffect } from "react";
 
 type WindowWithGlobals = Window & {
@@ -9,9 +10,9 @@ type WindowWithGlobals = Window & {
 };
 
 const SCRIPTS = [
-    "/assets/scripts/jquery-3.7.1.min.js",
-    "/assets/scripts/matter.js",
-    "/assets/scripts/throwable.js",
+    asset("/assets/scripts/jquery-3.7.1.min.js"),
+    asset("/assets/scripts/matter.js"),
+    asset("/assets/scripts/throwable.js"),
 ];
 
 const loadScript = (src: string) =>

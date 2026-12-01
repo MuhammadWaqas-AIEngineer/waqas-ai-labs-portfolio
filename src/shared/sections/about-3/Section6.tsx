@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import RevealText from "@/shared/effects/RevealText";
 
 // About 3 Section 6 - My Skills / Tech Stack
@@ -13,27 +14,27 @@ const ARROW_SVG = (
 
 const SKILL_CARDS = [
     {
-        thumb: "/assets/imgs/tech/tile-1.svg",
+        thumb: asset("/assets/imgs/tech/tile-1.svg"),
         title: "Workflow Automation",
         tags: ["n8n", "Webhooks", "CRM Syncing"],
     },
     {
-        thumb: "/assets/imgs/tech/tile-2.svg",
+        thumb: asset("/assets/imgs/tech/tile-2.svg"),
         title: "AI Agents",
         tags: ["Claude", "MCP", "Prompt Engineering"],
     },
     {
-        thumb: "/assets/imgs/tech/tile-3.svg",
+        thumb: asset("/assets/imgs/tech/tile-3.svg"),
         title: "Workspace Integrations",
         tags: ["Google Workspace", "Email", "Company Data"],
     },
     {
-        thumb: "/assets/imgs/tech/tile-4.svg",
+        thumb: asset("/assets/imgs/tech/tile-4.svg"),
         title: "Rapid MVPs",
         tags: ["Vibe Coding", "Web Prototypes", "Custom AI Tools"],
     },
     {
-        thumb: "/assets/imgs/tech/tile-5.svg",
+        thumb: asset("/assets/imgs/tech/tile-5.svg"),
         title: "Content Pipelines",
         tags: ["AI Transcription", "Repurposing", "Multi-platform"],
     },

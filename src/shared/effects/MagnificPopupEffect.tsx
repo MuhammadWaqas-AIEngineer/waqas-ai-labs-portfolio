@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 type WindowWithGlobals = Window & {
@@ -10,8 +11,8 @@ type WindowWithGlobals = Window & {
 };
 
 const SCRIPTS = [
-    "/assets/scripts/jquery-3.7.1.min.js",
-    "/assets/scripts/jquery.magnific-popup.min.js",
+    asset("/assets/scripts/jquery-3.7.1.min.js"),
+    asset("/assets/scripts/jquery.magnific-popup.min.js"),
 ];
 
 const loadScript = (src: string) =>

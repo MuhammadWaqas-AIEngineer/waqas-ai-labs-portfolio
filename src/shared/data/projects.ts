@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 export type Project = {
     title: string;
     image: string;
@@ -10,7 +11,7 @@ export type Project = {
 export const PROJECTS: Project[] = [
     {
         title: "Automated Lead Capture & Outreach System",
-        image: "/assets/imgs/tech/leads.svg",
+        image: asset("/assets/imgs/tech/leads.svg"),
         tags: ["n8n", "Webhooks", "Email Automation", "CRM Sync"],
         problem: "New leads arrived from forms and messages, then waited on manual copy-paste and follow-up.",
         solution:
@@ -19,7 +20,7 @@ export const PROJECTS: Project[] = [
     },
     {
         title: "AI Workspace Assistant via MCP",
-        image: "/assets/imgs/tech/agents.svg",
+        image: asset("/assets/imgs/tech/agents.svg"),
         tags: ["Claude", "MCP", "Google Workspace"],
         problem:
             "Answers lived across documents, email, and spreadsheets, so finding and acting on them meant constant context-switching.",
@@ -29,7 +30,7 @@ export const PROJECTS: Project[] = [
     },
     {
         title: "Automated Video-to-Content Pipeline",
-        image: "/assets/imgs/tech/pipeline.svg",
+        image: asset("/assets/imgs/tech/pipeline.svg"),
         tags: ["AI Transcription", "Content Repurposing", "Multi-platform"],
         problem: "Turning each video into posts for multiple platforms was slow, repetitive manual work.",
         solution:

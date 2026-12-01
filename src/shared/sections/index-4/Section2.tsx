@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 import RevealText from "@/shared/effects/RevealText";
 
@@ -13,11 +14,11 @@ const ARROW_SVG = (
 );
 
 const AVATARS = [
-    "/assets/imgs/tech/tile-1.svg",
-    "/assets/imgs/tech/tile-2.svg",
-    "/assets/imgs/tech/tile-3.svg",
-    "/assets/imgs/tech/tile-4.svg",
-    "/assets/imgs/tech/tile-5.svg",
+    asset("/assets/imgs/tech/tile-1.svg"),
+    asset("/assets/imgs/tech/tile-2.svg"),
+    asset("/assets/imgs/tech/tile-3.svg"),
+    asset("/assets/imgs/tech/tile-4.svg"),
+    asset("/assets/imgs/tech/tile-5.svg"),
 ];
 
 const QUOTE_SVG = (
@@ -66,7 +67,7 @@ const ICON_NETWORK = (
 const SERVICES = [
     {
         type: "card-1",
-        background: "/assets/imgs/tech/workflow.svg",
+        background: asset("/assets/imgs/tech/workflow.svg"),
         icon: ICON_STRATEGY,
         title: "Custom n8n Workflow Automation",
         description: "End-to-end automated business pipelines, webhook integrations, and CRM syncing.",
@@ -74,7 +75,7 @@ const SERVICES = [
     },
     {
         type: "card-2",
-        img: "/assets/imgs/tech/agents.svg",
+        img: asset("/assets/imgs/tech/agents.svg"),
         imgPosition: "bottom",
         icon: ICON_DESIGN,
         title: "AI Agents & MCP Integrations",
@@ -83,8 +84,8 @@ const SERVICES = [
     },
     {
         type: "card-3",
-        imgTop: "/assets/imgs/tech/mvp.svg",
-        imgBottom: "/assets/imgs/tech/dashboard.svg",
+        imgTop: asset("/assets/imgs/tech/mvp.svg"),
+        imgBottom: asset("/assets/imgs/tech/dashboard.svg"),
         icon: ICON_NETWORK,
         title: "Claude & Rapid MVP Development",
         description: "Custom AI tools, prompt engineering, and fast web prototypes built with vibe coding.",
@@ -111,7 +112,7 @@ export default function Section2() {
                             </span>
                             <div className="pt-40 ps-5 d-none d-md-block">
                                 <img
-                                    src="/assets/imgs/tech/tile-1.svg"
+                                    src={asset("/assets/imgs/tech/tile-1.svg")}
                                     alt="Waqas AI Labs"
                                     width={78}
                                     height={110}

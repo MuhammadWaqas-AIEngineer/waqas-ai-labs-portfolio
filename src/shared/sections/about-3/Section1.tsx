@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 import RevealText from "@/shared/effects/RevealText";
 import TiltPhoto from "@/shared/elements/TiltPhoto";
@@ -118,7 +119,7 @@ export default function Section1() {
                         <span>Webhooks</span>
                     </div>
                     <TiltPhoto
-                        src="/assets/imgs/waqas-photo.webp"
+                        src={asset("/assets/imgs/waqas-photo.webp")}
                         alt="Muhammad Waqas, AI Automation Engineer"
                         width={1254}
                         height={1254}

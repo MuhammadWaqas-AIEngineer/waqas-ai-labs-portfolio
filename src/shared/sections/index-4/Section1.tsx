@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 import { CONTACT } from "@/shared/contact";
 import TiltPhoto from "@/shared/elements/TiltPhoto";
@@ -116,7 +117,7 @@ export default function Section1() {
                             </div>
                             <div className="col-xxl-4 col-lg-6 col-md-10 ms-lg-auto mt-lg-0 mt-4">
                                 <TiltPhoto
-                                    src="/assets/imgs/waqas-photo.webp"
+                                    src={asset("/assets/imgs/waqas-photo.webp")}
                                     alt="Muhammad Waqas, AI Automation Engineer"
                                     width={1254}
                                     height={1254}

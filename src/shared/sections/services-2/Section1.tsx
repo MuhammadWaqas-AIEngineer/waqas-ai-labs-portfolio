@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 // Services 2 Section 1 - Hero (My Services + banner)
 
 const ARROW_SVG = (
@@ -42,7 +43,7 @@ export default function Section1() {
                 <img
                     className="img-cover scale-up"
                     data-speed=".4"
-                    src="/assets/imgs/tech/banner-services.svg"
+                    src={asset("/assets/imgs/tech/banner-services.svg")}
                     alt="Waqas AI Labs"
                     width={1920}
                     height={800} loading="lazy" />

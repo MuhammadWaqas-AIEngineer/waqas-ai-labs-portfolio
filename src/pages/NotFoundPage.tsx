@@ -1,3 +1,4 @@
+import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 import PageMeta from "@/seo/PageMeta";
 import RevealText from "@/shared/effects/RevealText";
@@ -63,7 +64,7 @@ export default function NotFoundPage() {
                                 <img
                                     data-speed=".8"
                                     className="img-cover"
-                                    src="/assets/imgs/tech/tile-2.svg"
+                                    src={asset("/assets/imgs/tech/tile-2.svg")}
                                     alt="Waqas AI Labs"
                                     width={480}
                                     height={600}
