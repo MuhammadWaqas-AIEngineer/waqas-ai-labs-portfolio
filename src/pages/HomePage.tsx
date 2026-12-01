@@ -1,11 +1,10 @@
 import PageMeta from "@/seo/PageMeta";
 import Section1 from "@/shared/sections/index-4/Section1";
 import Section2 from "@/shared/sections/index-4/Section2";
-import Section4 from "@/shared/sections/index-4/Section4";
-import Section3 from "@/shared/sections/index-4/Section3";
+import SectionWork from "@/shared/sections/index-4/SectionWork";
 import SectionCta from "@/shared/sections/index-4/SectionCta";
 
-export default function Home16Page() {
+export default function HomePage() {
   return (
     <>
       <PageMeta
@@ -14,8 +13,7 @@ export default function Home16Page() {
       />
       <Section1 />
       <Section2 />
-      <Section4 />
-      <Section3 />
+      <SectionWork />
       <SectionCta />
     </>
   );

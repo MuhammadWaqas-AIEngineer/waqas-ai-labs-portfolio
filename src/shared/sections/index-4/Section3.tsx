@@ -57,7 +57,7 @@ const PROCESS_CARDS = [
 export default function Section3() {
     return (
         <div className="container-2200 bg-neutral-50">
-            <section className="sec-3-home-4 pt-130 pb-100 rounded-5 mx-lg-3 mx-2 fix p-relative bg-neutral-0">
+            <section className="sec-3-home-4 pt-120 pb-100 rounded-5 mx-lg-3 mx-2 fix p-relative bg-neutral-0">
                 {/* Background grid */}
                 <div className="position-absolute w-100 h-100 d-grid top-0 md:grid-cols-7 gap-0 z-0 opacity-10">
                     {[0, 1, 2, 3, 4, 5, 6].map((i) => (
@@ -103,13 +103,13 @@ export default function Section3() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <Link className="at-btn-circle" to="/contact-2">
+                                <Link className="at-btn-circle" to="/contact">
                                     {ARROW_CIRCLE}
                                 </Link>
-                                <Link className="at-btn z-index-1" to="/contact-2">
+                                <Link className="at-btn z-index-1" to="/contact">
                                     Work with me
                                 </Link>
-                                <Link className="at-btn-circle" to="/contact-2">
+                                <Link className="at-btn-circle" to="/contact">
                                     {ARROW_CIRCLE}
                                 </Link>
                             </div>

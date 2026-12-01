@@ -23,34 +23,6 @@ const ARROW_CIRCLE_SVG = (
     </svg>
 );
 
-const JOURNEY_ITEMS = [
-    {
-        date: "Automation",
-        title: "Custom n8n Workflows",
-        desc: "End-to-end automated business pipelines, webhook integrations, and CRM syncing.",
-    },
-    {
-        date: "AI Agents",
-        title: "Autonomous AI Assistants",
-        desc: "Agents connected to Google Workspace, email, and internal company data.",
-    },
-    {
-        date: "MCP",
-        title: "MCP Integrations",
-        desc: "Connecting Claude to the tools and data your business already uses.",
-    },
-    {
-        date: "Claude",
-        title: "Claude-Powered Applications",
-        desc: "Custom AI tools and prompt engineering tailored to your workflow.",
-    },
-    {
-        date: "Vibe Coding",
-        title: "Rapid MVP Prototyping",
-        desc: "Fast web prototypes built with vibe coding, so ideas get in front of users quickly.",
-    },
-];
-
 export default function Section1() {
     return (
         <section className="sec-1-about pt-150 overflow-hidden">
@@ -83,18 +55,18 @@ export default function Section1() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <Link className="at-btn-circle" to="/portfolio-3">
+                                <Link className="at-btn-circle" to="/portfolio">
                                     {ARROW_CIRCLE_SVG}
                                 </Link>
-                                <Link className="at-btn z-index-1" to="/portfolio-3">
+                                <Link className="at-btn z-index-1" to="/portfolio">
                                     See my work
                                 </Link>
-                                <Link className="at-btn-circle" to="/portfolio-3">
+                                <Link className="at-btn-circle" to="/portfolio">
                                     {ARROW_CIRCLE_SVG}
                                 </Link>
                             </div>
                             <Link
-                                to="/contact-2"
+                                to="/contact"
                                 className="at-btn common-black border-bottom-900 text-uppercase bg-transparent rounded-0 p-0 pb-2"
                             >
                                 <span className="text-uppercase">
@@ -127,47 +99,6 @@ export default function Section1() {
                         badge="Open to new projects"
                         className="about-stage__photo"
                     />
-                </div>
-            </div>
-            <div className="container pt-100 pb-100">
-                <div className="row g-5">
-                    <div className="col-lg-3">
-                        <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
-                            <span className="text-uppercase">
-                                <span className="text-1">What I do</span>
-                                <span className="text-2">What I do</span>
-                            </span>
-                            <i>
-                                {ARROW_SVG}
-                                {ARROW_SVG}
-                            </i>
-                        </span>
-                        <h3 className="mb-0">Focus Areas</h3>
-                        <h6 className="fz-font-lg reveal-text">
-                            <RevealText>
-                                Building AI-powered systems that remove manual work and give teams their hours back
-                            </RevealText>
-                        </h6>
-                    </div>
-                    <div className="col-lg-8 ms-lg-auto block-journey">
-                        <div className="journey-list-wrap">
-                            <div className="journey-list-line" aria-hidden />
-                            <ul className="journey-list" role="list">
-                                {JOURNEY_ITEMS.map((item, i) => (
-                                    <li key={i} className="journey-list__item border-bottom-100">
-                                        <span className="journey-list__date neutral-900">{item.date}</span>
-                                        <div className="journey-list__body">
-                                            <h6 className="journey-list__title neutral-900">{item.title}</h6>
-                                            <p className="journey-list__desc neutral-500">{item.desc}</p>
-                                        </div>
-                                        <Link to="#" className="journey-list__link neutral-900" aria-label="View details">
-                                            {ARROW_SVG}
-                                        </Link>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>

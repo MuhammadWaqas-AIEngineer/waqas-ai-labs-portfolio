@@ -32,10 +32,10 @@ const SOCIAL_LINKS = [
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about-3" },
-  { label: "Services", href: "/services-2" },
-  { label: "Portfolio", href: "/portfolio-3" },
-  { label: "Contact", href: "/contact-2" },
+  { label: "Services", href: "/services" },
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "About Me", href: "/about" },
+  { label: "Contact Me", href: "/contact" },
 ] as const;
 
 function FooterServiceTag({ label }: { label: string }) {

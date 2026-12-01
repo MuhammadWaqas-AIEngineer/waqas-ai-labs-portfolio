@@ -1,4 +1,3 @@
-import { asset } from "@/shared/asset";
 // Services 2 Section 1 - Hero (My Services + banner)
 
 const ARROW_SVG = (
@@ -12,7 +11,7 @@ const ARROW_SVG = (
 
 export default function Section1() {
     return (
-        <section className="sec-1-services2 pt-150 border-bottom-100 overflow-hidden">
+        <section className="sec-1-services2 pt-150 pb-60 overflow-hidden">
             <div className="container">
                 <div className="row align-items-center mb-20">
                     <div className="col-12">
@@ -38,15 +37,6 @@ export default function Section1() {
                         </h6>
                     </div>
                 </div>
-            </div>
-            <div className="at-banner-thumb overflow-hidden scale-up-img">
-                <img
-                    className="img-cover scale-up"
-                    data-speed=".4"
-                    src={asset("/assets/imgs/tech/banner-services.svg")}
-                    alt="Waqas AI Labs"
-                    width={1920}
-                    height={800} loading="lazy" />
             </div>
         </section>
     );

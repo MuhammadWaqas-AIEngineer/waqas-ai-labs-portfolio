@@ -30,10 +30,10 @@ const TAGS = [
     "Vibe Coding",
 ];
 const FOOTER_NAV = [
-    { label: "n8n Automation", href: "/services-2" },
-    { label: "AI Agents & MCP", href: "/services-2" },
-    { label: "Claude & Rapid MVPs", href: "/services-2" },
-    { label: "Featured Projects", href: "/portfolio-3" },
+    { label: "n8n Automation", href: "/services" },
+    { label: "AI Agents & MCP", href: "/services" },
+    { label: "Claude & Rapid MVPs", href: "/services" },
+    { label: "Featured Projects", href: "/portfolio" },
 ];
 
 function AtBtn({
@@ -109,7 +109,7 @@ export default function Section1() {
                                         <span className="text-1">CHAT ON WHATSAPP</span>
                                         <span className="text-2">CHAT ON WHATSAPP</span>
                                     </AtBtnExternal>
-                                    <AtBtn href="/portfolio-3">
+                                    <AtBtn href="/portfolio">
                                         <span className="text-1">VIEW PROJECTS</span>
                                         <span className="text-2">VIEW PROJECTS</span>
                                     </AtBtn>

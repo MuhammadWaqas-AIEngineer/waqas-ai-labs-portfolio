@@ -750,3 +750,61 @@ button.at-btn:hover {
 .sec-1-home-4-wrap .sec-1-home-4__btns a.at-btn:not(.hero-whatsapp):hover {
   background: rgba(255, 255, 255, 0.16);
 }
+
+/* ---------- Home: featured work teaser ---------- */
+.work-teaser {
+  padding: clamp(48px, 6vw, 90px) 0;
+}
+.work-teaser__eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--brand-blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.work-card {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--at-neutral-100);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--brand-ink);
+  text-decoration: none;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.work-card:hover {
+  border-color: var(--brand-blue);
+  box-shadow: 0 18px 40px -24px rgba(37, 99, 235, 0.55);
+  color: var(--brand-ink);
+  transform: translateY(-4px);
+}
+.work-card__img img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: fill;
+}
+.work-card__body {
+  padding: 20px 22px 24px;
+}
+.work-card__title {
+  margin: 0 0 8px;
+  color: var(--brand-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.work-card__text {
+  margin: 0 0 14px;
+  color: var(--at-neutral-500);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.work-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

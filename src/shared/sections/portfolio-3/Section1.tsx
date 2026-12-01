@@ -52,7 +52,7 @@ export default function Section1() {
                                                     </span>
                                                 ))}
                                             </div>
-                                            <Link to="/contact-2" className="card_case__studies-link text-white">
+                                            <Link to="/contact" className="card_case__studies-link text-white">
                                                 <span className="text-white text-nowrap">Discuss a similar build</span>
                                                 {PLUS_ICON}
                                             </Link>

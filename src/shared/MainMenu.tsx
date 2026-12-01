@@ -5,10 +5,10 @@ type Item = { to: string; label: string };
 
 const MENU_LINKS: Item[] = [
   { to: "/", label: "Home" },
-  { to: "/about-3", label: "About Me" },
-  { to: "/services-2", label: "Services" },
-  { to: "/portfolio-3", label: "Portfolio" },
-  { to: "/contact-2", label: "Contact" },
+  { to: "/services", label: "Services" },
+  { to: "/portfolio", label: "Portfolio" },
+  { to: "/about", label: "About Me" },
+  { to: "/contact", label: "Contact Me" },
 ];
 
 function LinkSwap({ label }: { label: string }) {
