@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="900"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#020617"/></linearGradient>
+<radialGradient id="gc"><stop offset="0" stop-color="#60A5FA" stop-opacity=".38"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#10B981" stop-opacity=".42"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect x="-3000" y="-3000" width="7200" height="6900" fill="url(#bg)"/>
+<rect x="-3000" y="-3000" width="7200" height="6900" fill="url(#grid)"/>
+<circle cx="216" cy="180" r="495.00000000000006" fill="url(#gc)"/>
+<circle cx="1020" cy="765" r="540" fill="url(#gv)"/>
+<path d="M290 450 C355 450 355 450 420 450" fill="none" stroke="url(#ln)" stroke-width="3" stroke-opacity=".85"/>
+<circle cx="355" cy="450" r="6" fill="#FACC15"/><circle cx="355" cy="450" r="14" fill="#FACC15" fill-opacity=".2"/>
+<path d="M680 450 C740 450 740 260 800 260" fill="none" stroke="url(#ln)" stroke-width="3" stroke-opacity=".85"/>
+<circle cx="740" cy="355" r="6" fill="#FACC15"/><circle cx="740" cy="355" r="14" fill="#FACC15" fill-opacity=".2"/>
+<path d="M680 450 C740 450 740 450 800 450" fill="none" stroke="url(#ln)" stroke-width="3" stroke-opacity=".85"/>
+<circle cx="740" cy="450" r="6" fill="#FACC15"/><circle cx="740" cy="450" r="14" fill="#FACC15" fill-opacity=".2"/>
+<path d="M680 450 C740 450 740 640 800 640" fill="none" stroke="url(#ln)" stroke-width="3" stroke-opacity=".85"/>
+<circle cx="740" cy="545" r="6" fill="#FACC15"/><circle cx="740" cy="545" r="14" fill="#FACC15" fill-opacity=".2"/>
+<rect x="60" y="355" width="230" height="190" rx="22" fill="#0F172A" stroke="#60A5FA" stroke-width="2"/><polygon points="145,400 145,500 225,450" fill="#60A5FA"/><text x="175" y="578" fill="#E2E8F0" font-size="20" text-anchor="middle">Video</text>
+<g>
+<rect x="420" y="400" width="260" height="100" rx="18" fill="#0F172A" fill-opacity=".92" stroke="#10B981" stroke-width="2"/>
+<rect x="420" y="400" width="260" height="100" rx="18" fill="#10B981" fill-opacity=".08"/>
+<circle cx="446" cy="450" r="9" fill="#10B981"/><circle cx="446" cy="450" r="18" fill="#10B981" fill-opacity=".2"/>
+<text x="472" y="448" fill="#fff" font-size="22" font-weight="700">AI Transcript</text>
+<text x="472" y="472" fill="#E2E8F0" font-size="15" opacity=".75">transcribe</text>
+</g>
+<g>
+<rect x="800" y="215" width="280" height="90" rx="18" fill="#0F172A" fill-opacity=".92" stroke="#60A5FA" stroke-width="2"/>
+<rect x="800" y="215" width="280" height="90" rx="18" fill="#60A5FA" fill-opacity=".08"/>
+<circle cx="826" cy="260" r="9" fill="#60A5FA"/><circle cx="826" cy="260" r="18" fill="#60A5FA" fill-opacity=".2"/>
+<text x="852" y="267" fill="#fff" font-size="22" font-weight="700">LinkedIn Post</text>
+
+</g>
+<g>
+<rect x="800" y="405" width="280" height="90" rx="18" fill="#0F172A" fill-opacity=".92" stroke="#10B981" stroke-width="2"/>
+<rect x="800" y="405" width="280" height="90" rx="18" fill="#10B981" fill-opacity=".08"/>
+<circle cx="826" cy="450" r="9" fill="#10B981"/><circle cx="826" cy="450" r="18" fill="#10B981" fill-opacity=".2"/>
+<text x="852" y="457" fill="#fff" font-size="22" font-weight="700">Short Clip</text>
+
+</g>
+<g>
+<rect x="800" y="595" width="280" height="90" rx="18" fill="#0F172A" fill-opacity=".92" stroke="#60A5FA" stroke-width="2"/>
+<rect x="800" y="595" width="280" height="90" rx="18" fill="#60A5FA" fill-opacity=".08"/>
+<circle cx="826" cy="640" r="9" fill="#60A5FA"/><circle cx="826" cy="640" r="18" fill="#60A5FA" fill-opacity=".2"/>
+<text x="852" y="647" fill="#fff" font-size="22" font-weight="700">Blog Article</text>
+
+</g></svg>

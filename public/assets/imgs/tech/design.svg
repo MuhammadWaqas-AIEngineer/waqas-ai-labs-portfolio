@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="700"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#020617"/></linearGradient>
+<radialGradient id="gc"><stop offset="0" stop-color="#60A5FA" stop-opacity=".38"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#10B981" stop-opacity=".42"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect x="-3000" y="-3000" width="7000" height="6700" fill="url(#bg)"/>
+<rect x="-3000" y="-3000" width="7000" height="6700" fill="url(#grid)"/>
+<circle cx="180" cy="140" r="385.00000000000006" fill="url(#gc)"/>
+<circle cx="850" cy="595" r="420" fill="url(#gv)"/>
+<rect x="380" y="230" width="240" height="240" rx="26" fill="#0F172A" stroke="url(#ln)" stroke-width="4"/><rect x="440" y="290" width="120" height="120" rx="14" fill="#60A5FA" fill-opacity=".25" stroke="#60A5FA"/><path d="M410 230 V160M410 470 V540M380 260 H310M620 260 H690" stroke="#10B981" stroke-width="4" opacity=".8"/><path d="M446 230 V160M446 470 V540M380 296 H310M620 296 H690" stroke="#10B981" stroke-width="4" opacity=".8"/><path d="M482 230 V160M482 470 V540M380 332 H310M620 332 H690" stroke="#10B981" stroke-width="4" opacity=".8"/><path d="M518 230 V160M518 470 V540M380 368 H310M620 368 H690" stroke="#10B981" stroke-width="4" opacity=".8"/><path d="M554 230 V160M554 470 V540M380 404 H310M620 404 H690" stroke="#10B981" stroke-width="4" opacity=".8"/><path d="M590 230 V160M590 470 V540M380 440 H310M620 440 H690" stroke="#10B981" stroke-width="4" opacity=".8"/></svg>
