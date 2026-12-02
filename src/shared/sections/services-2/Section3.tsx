@@ -8,7 +8,7 @@ const FAQ_ITEMS = [
         id: "collapseOne",
         num: "1",
         question: "What services do you offer?",
-        answer: "Custom n8n workflow automation, AI agents with MCP integrations, and Claude-powered tools and rapid MVPs built with vibe coding.",
+        answer: "I offer custom n8n workflow automation, AI agents with MCP integrations, and Claude-powered tools and rapid MVPs built with vibe coding.",
         open: true,
     },
     {
@@ -22,7 +22,7 @@ const FAQ_ITEMS = [
         id: "collapseThree",
         num: "3",
         question: "Do I need a technical background to work with you?",
-        answer: "No. Explain the problem you are trying to solve and I will translate it into a working system.",
+        answer: "No. Explain the problem you are trying to solve, and I will translate it into a working system.",
         open: false,
     },
     {

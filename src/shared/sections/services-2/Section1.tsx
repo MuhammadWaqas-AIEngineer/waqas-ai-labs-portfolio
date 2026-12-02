@@ -17,8 +17,8 @@ export default function Section1() {
                     <div className="col-12">
                         <span className="at-btn common-black bg-transparent mb-10 rounded-0 p-0">
                             <span className="text-uppercase">
-                                <span className="text-1">n8n - AI Agents - Claude</span>
-                                <span className="text-2">n8n - AI Agents - Claude</span>
+                                <span className="text-1">Automation · AI Agents · Claude</span>
+                                <span className="text-2">Automation · AI Agents · Claude</span>
                             </span>
                             <i>
                                 {ARROW_SVG}

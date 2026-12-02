@@ -36,7 +36,7 @@ const SKILL_CARDS = [
     {
         thumb: asset("/assets/imgs/tech/tile-5.svg"),
         title: "Content Pipelines",
-        tags: ["AI Transcription", "Repurposing", "Multi-platform"],
+        tags: ["AI Transcription", "Content Repurposing", "Multi-platform"],
     },
 ];
 
@@ -57,7 +57,7 @@ export default function Section6() {
                             </i>
                         </span>
                         <h3 className="reveal-text">
-                            <RevealText>Tech Stack / Tools</RevealText>
+                            <RevealText>Tech Stack &amp; Tools</RevealText>
                         </h3>
                     </div>
                     <div className="col-xxl-5 col-lg-7 text-lg-end ms-auto">

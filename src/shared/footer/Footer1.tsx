@@ -133,7 +133,7 @@ export default function Footer1() {
               </div>
               <div className="col-xxl-9 col-lg-8 col-12 text-lg-end">
                 <h1 className="fz-160 common-white mb-0 text-scale-anim">
-                  Waqas AI Labs<sup className="fz-80 fw-400">®</sup>
+                  Waqas AI Labs
                 </h1>
               </div>
             </div>

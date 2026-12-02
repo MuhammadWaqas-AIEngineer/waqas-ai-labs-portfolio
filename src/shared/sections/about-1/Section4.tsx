@@ -98,7 +98,7 @@ const OFFICES = [
         lines: [
             { label: "Email", text: EMAIL, href: `mailto:${EMAIL}` },
             { label: "Phone", text: CONTACT.phone, href: CONTACT.phoneHref },
-            { label: "WhatsApp", text: "Chat on WhatsApp", href: CONTACT.whatsappHref },
+            { label: "WhatsApp", text: "Start a chat", href: CONTACT.whatsappHref },
         ],
     },
     {
@@ -148,8 +148,7 @@ export default function Section4({ classList = "" }: { classList?: string }) {
                     <div className="col-xxl-4 col-lg-6 col-md-8 ms-lg-auto text-lg-end">
                         <div className="scroll-rotate d-lg-inline-block d-none">{SCROLL_ROTATE_SVG}</div>
                         <p className="fz-font-lg pt-lg-4 mb-0">
-                            Tell me about the process you want to automate <br />
-                            or the AI tool you want to build.
+                            Tell me about the process you want to automate or the AI tool you want to build.
                         </p>
                         <ContactButtons light className="justify-content-lg-end mt-4" />
                     </div>
@@ -245,8 +244,8 @@ export default function Section4({ classList = "" }: { classList?: string }) {
                             <div className="sec-4-about-form__actions">
                                 <button type="submit" className="sec-4-about-form__btn at-btn">
                                     <span>
-                                        <span className="text-1 text-capitalize">Send Message</span>
-                                        <span className="text-2 text-capitalize">Send Message</span>
+                                        <span className="text-1">Send message</span>
+                                        <span className="text-2">Send message</span>
                                     </span>
                                     <i>
                                         {ARROW_SVG}

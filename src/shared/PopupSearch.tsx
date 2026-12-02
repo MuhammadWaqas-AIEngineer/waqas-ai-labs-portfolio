@@ -2,18 +2,14 @@ import { asset } from "@/shared/asset";
 import { Link } from "react-router-dom";
 
 const POPULAR_SEARCHES = [
-  "UI / UX Design",
-  "Photography",
-  "Digital Marketing",
-  "Creative",
-  "Innovative",
-  "Visionary",
-  "Disruptive",
-  "Adaptive",
-  "Reliable",
-  "Scalable",
-  "Impactful",
-  "Dynamic",
+  "n8n workflows",
+  "AI agents",
+  "MCP integrations",
+  "Claude",
+  "Vibe coding",
+  "CRM automation",
+  "Google Workspace",
+  "Rapid MVPs",
 ];
 
 interface PopupSearchProps {

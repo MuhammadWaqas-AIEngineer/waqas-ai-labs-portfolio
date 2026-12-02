@@ -92,7 +92,7 @@ export default function Section3() {
                             </span>
                             <h3 className="reveal-text mb-0">
                                 <RevealText>
-                                    I'm Muhammad Waqas — I build AI systems that remove manual work, step by step
+                                    How I turn manual work into automated systems, step by step
                                 </RevealText>
                             </h3>
                         </div>

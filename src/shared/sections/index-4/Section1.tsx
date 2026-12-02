@@ -102,7 +102,7 @@ export default function Section1() {
                             </div>
                             <div className="col-xxl-5 col-lg-5 mb-5 mb-lg-0 pe-xxl-5">
                                 <h4 className="sec-1-home-4__headline fw-600 text-white mb-4 mb-md-5 lh-1">
-                                    I build autonomous AI Agents, custom n8n workflows, and Claude-powered applications that save businesses hours of manual work.
+                                    I build autonomous AI agents, custom n8n workflows, and Claude-powered applications that save businesses hours of manual work.
                                 </h4>
                                 <div className="sec-1-home-4__btns d-flex flex-wrap gap-3">
                                     <AtBtnExternal href={CONTACT.whatsappHref}>
@@ -139,9 +139,6 @@ export default function Section1() {
                         <div className="sec-1-home-4__footer pt-60 pt-lg-8 mt-5 mt-lg-8">
                             <h2 className="sec-1-home-4__brand fz-200 text-white mb-4 text-scale-anim">
                                 Waqas AI Labs
-                                <span className="sec-1-home-4__brand-suffix">
-                                    <sup>®</sup>
-                                </span>
                             </h2>
                             <div className="container p-relative z-index-2">
                                 <div className="row">

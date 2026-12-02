@@ -43,7 +43,7 @@ export default function NotFoundPage() {
                                 <RevealText>Oops! That page can&apos;t be found.</RevealText>
                             </h1>
                             <p className="fw-400 fz-font-3xl neutral-900 mb-40 w-75 lh-sm">
-                                It looks like nothing was found at this location. Head back home or get in touch and I will point you in the right direction.
+                                Nothing was found at this address. Head back home, or get in touch and I&apos;ll point you in the right direction.
                             </p>
                             <Link
                                 to="/"

@@ -808,3 +808,12 @@ button.at-btn:hover {
   flex-wrap: wrap;
   gap: 8px;
 }
+
+/* ---------- Keep brand spelling intact (n8n is lowercase) ---------- */
+.at-btn {
+  text-transform: none;
+}
+.card_case__studies-tag {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}

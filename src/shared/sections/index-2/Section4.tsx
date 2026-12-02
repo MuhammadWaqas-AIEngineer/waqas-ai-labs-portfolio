@@ -62,9 +62,6 @@ export default function Section4({ className }: Section4Props) {
                                         {ARROW_SVG}
                                     </i>
                                 </span>
-                                <span className="fs-font-md fw-500 text-decoration-underline">
-                                    Waqas AI Labs © 2026
-                                </span>
                             </div>
                         </div>
                     </div>

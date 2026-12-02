@@ -43,8 +43,7 @@ export default function Section1() {
                             <RevealText>About Me</RevealText>
                         </h1>
                         <p className="mb-0 fz-font-lg fw-600 neutral-900">
-                            I&apos;m an AI Automation Engineer &amp; Vibe Coding Specialist. I build autonomous AI agents, <br />
-                            custom n8n workflows, and Claude-powered applications that save businesses hours of manual work.
+                            I&apos;m an AI Automation Engineer and Vibe Coding Specialist. I build autonomous AI agents, custom n8n workflows, and Claude-powered applications that save businesses hours of manual work.
                         </p>
                     </div>
                     <div className="col-lg-5 ms-auto">
