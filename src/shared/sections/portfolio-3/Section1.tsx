@@ -56,6 +56,17 @@ export default function Section1() {
                                                 <span className="text-white text-nowrap">Discuss a similar build</span>
                                                 {PLUS_ICON}
                                             </Link>
+                                            {project.doc && (
+                                                <a
+                                                    href={project.doc}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="card_case__studies-link text-white"
+                                                >
+                                                    <span className="text-white text-nowrap">View sample handover pack</span>
+                                                    {PLUS_ICON}
+                                                </a>
+                                            )}
                                         </div>
                                     </div>
                                     <div className="card_case__studies-right">

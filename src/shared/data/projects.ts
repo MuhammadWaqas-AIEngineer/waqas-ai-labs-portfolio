@@ -3,6 +3,7 @@ export type Project = {
     title: string;
     image: string;
     video?: string;
+    doc?: string;
     tags: string[];
     problem: string;
     solution: string;
@@ -14,6 +15,7 @@ export const PROJECTS: Project[] = [
         title: "Website Lead Capture Workflow (n8n Demo)",
         image: asset("/assets/imgs/tech/leads.svg"),
         video: asset("/assets/videos/lead-capture-demo.mp4"),
+        doc: asset("/assets/docs/client-handover-website-lead-capture.html"),
         tags: ["n8n", "Webhooks", "Google Sheets", "Gmail"],
         problem: "Website enquiries needed manual copy-paste into a sheet, and nobody confirmed receipt to the sender.",
         solution:
