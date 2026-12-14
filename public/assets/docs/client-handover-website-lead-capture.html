@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample Client Handover: Website Lead Capture Workflow</title>
+<style>
+  :root {
+    --indigo: #4F46E5; --teal: #0D9488; --amber: #D97706; --rose: #E11D48;
+    --green: #16A34A; --violet: #7C3AED; --sky: #0284C7; --slate: #334155;
+    --bg: #F8FAFC; --card: #FFFFFF; --muted: #64748B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, Arial, sans-serif; background: var(--bg); color: var(--slate); line-height: 1.55; }
+  header { background: linear-gradient(120deg, var(--indigo), var(--violet) 50%, var(--teal)); color: #fff; padding: 40px 24px; }
+  header h1 { margin: 0 0 8px; font-size: 30px; }
+  header p { margin: 4px 0; opacity: .95; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin: 4px 4px 0 0; color: #fff; }
+  main { max-width: 1040px; margin: 0 auto; padding: 24px; }
+  section { background: var(--card); border-radius: 16px; padding: 24px; margin: 20px 0; box-shadow: 0 2px 10px rgba(15,23,42,.06); border-top: 6px solid var(--c, var(--indigo)); }
+  section h2 { margin: 0 0 14px; font-size: 21px; color: var(--c, var(--indigo)); }
+  h3 { color: var(--slate); font-size: 16px; margin: 18px 0 8px; }
+  .note { background: #FEF3C7; border-left: 4px solid var(--amber); padding: 10px 14px; border-radius: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .card { border-radius: 12px; padding: 16px; color: #fff; }
+  .card h4 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; font-size: 14px; opacity: .97; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+  th { background: #EEF2FF; color: var(--indigo); text-align: left; padding: 10px; }
+  td { padding: 10px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
+  tr:nth-child(even) td { background: #FAFAFF; }
+  .pass { color: #fff; background: var(--green); padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .todo { color: #fff; background: var(--rose); padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .confirm { color: #7C2D12; background: #FFEDD5; padding: 1px 7px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li { counter-increment: step; position: relative; padding: 12px 14px 12px 58px; margin: 10px 0; background: #F1F5F9; border-radius: 12px; }
+  .steps li::before { content: counter(step); position: absolute; left: 14px; top: 12px; width: 32px; height: 32px; border-radius: 50%; background: var(--indigo); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .steps .expect { display: block; margin-top: 4px; color: var(--teal); font-size: 14px; font-weight: 600; }
+  .tag { display: inline-block; padding: 2px 9px; border-radius: 6px; font-size: 12px; font-weight: 700; color: #fff; margin-right: 6px; }
+  .checklist li { list-style: none; margin: 8px 0; padding-left: 4px; }
+  .checklist input { margin-right: 10px; transform: scale(1.2); accent-color: var(--green); }
+  svg text { font-family: "Segoe UI", Arial, sans-serif; }
+  .legend span { margin-right: 14px; font-size: 13px; }
+  @media print { header, section { box-shadow: none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Client Handover: Website Lead Capture Workflow</h1>
+  <p>n8n automation: website enquiry to Google Sheets, with an automatic confirmation email.</p>
+  <span class="badge" style="background:#F59E0B">SAMPLE DOCUMENTATION, practice project, not a client delivery</span>
+  <span class="badge" style="background:#0EA5E9">Tested with sample data</span>
+  <span class="badge" style="background:#E11D48">Items marked CONFIRM need client input</span>
+</header>
+
+<main>
+
+<section style="--c: var(--indigo)">
+  <h2>1. Project overview</h2>
+  <p><strong>Client:</strong> <span class="confirm">CONFIRM: client name and business type</span><br>
+  <strong>Readers:</strong> <span class="confirm">CONFIRM: business owner, technical staff, or both</span></p>
+  <div class="grid">
+    <div class="card" style="background:linear-gradient(135deg,#F43F5E,#FB7185)">
+      <h4>The problem</h4>
+      <p>Website enquiries needed manual copy-paste into a sheet, and nobody confirmed receipt to the sender.</p>
+    </div>
+    <div class="card" style="background:linear-gradient(135deg,#0D9488,#14B8A6)">
+      <h4>The solution</h4>
+      <p>An n8n workflow receives each enquiry through a webhook, checks that an email address is present, saves the lead as a new Google Sheets row, and sends an automatic confirmation email.</p>
+    </div>
+  </div>
+</section>
+
+<section style="--c: var(--violet)">
+  <h2>2. Architecture</h2>
+  <svg viewBox="0 0 960 170" width="100%" role="img" aria-label="Data flow from website form to confirmation email">
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+      </marker>
+    </defs>
+    <g>
+      <rect x="10" y="50" width="160" height="70" rx="14" fill="#6366F1"/>
+      <text x="90" y="80" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Website form</text>
+      <text x="90" y="102" text-anchor="middle" fill="#E0E7FF" font-size="12">POST JSON</text>
+    </g>
+    <line x1="170" y1="85" x2="205" y2="85" stroke="#64748B" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="210" y="50" width="160" height="70" rx="14" fill="#7C3AED"/>
+      <text x="290" y="80" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">1. Webhook</text>
+      <text x="290" y="102" text-anchor="middle" fill="#EDE9FE" font-size="12">receives enquiry</text>
+    </g>
+    <line x1="370" y1="85" x2="405" y2="85" stroke="#64748B" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="410" y="50" width="160" height="70" rx="14" fill="#D97706"/>
+      <text x="490" y="80" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">2. If</text>
+      <text x="490" y="102" text-anchor="middle" fill="#FEF3C7" font-size="12">email not empty?</text>
+    </g>
+    <line x1="570" y1="85" x2="605" y2="85" stroke="#64748B" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="587" y="76" text-anchor="middle" fill="#16A34A" font-size="12" font-weight="700">true</text>
+    <g>
+      <rect x="610" y="50" width="160" height="70" rx="14" fill="#16A34A"/>
+      <text x="690" y="80" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">3. Google Sheets</text>
+      <text x="690" y="102" text-anchor="middle" fill="#DCFCE7" font-size="12">new Lead row</text>
+    </g>
+    <line x1="770" y1="85" x2="805" y2="85" stroke="#64748B" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="810" y="50" width="140" height="70" rx="14" fill="#0284C7"/>
+      <text x="880" y="80" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">4. Gmail</text>
+      <text x="880" y="102" text-anchor="middle" fill="#E0F2FE" font-size="12">confirmation sent</text>
+    </g>
+  </svg>
+  <p style="color:var(--muted);font-size:13px">Hosting: <span class="confirm">CONFIRM: n8n Cloud, VPS, or client server</span></p>
+</section>
+
+<section style="--c: var(--teal)">
+  <h2>3. Workflow explanation</h2>
+  <div class="grid">
+    <div class="card" style="background:#6366F1"><h4>Step 1: Webhook (POST)</h4><p>Receives the enquiry. Expects JSON with name, email, phone, source, and message.</p></div>
+    <div class="card" style="background:#D97706"><h4>Step 2: If</h4><p>Checks that the email is not empty. Only the true branch continues.</p></div>
+    <div class="card" style="background:#16A34A"><h4>Step 3: Append row</h4><p>Adds one row to the Lead sheet: Name, Email, Phone, Source, Message, Received At, and Status set to "New".</p></div>
+    <div class="card" style="background:#0284C7"><h4>Step 4: Gmail</h4><p>Sends "Thank you for your enquiry" with the sender's name.</p></div>
+  </div>
+  <p style="margin-top:14px;font-size:14px">Workflow name in n8n: Website Lead Capture. Suggested rename: "Website Lead Capture (Sheets + Email)". <span class="confirm">CONFIRM: final name</span></p>
+</section>
+
+<section style="--c: var(--amber)">
+  <h2>4. Tools and integrations</h2>
+  <table>
+    <tr><th>Tool</th><th>Purpose</th><th>Account owner</th></tr>
+    <tr><td><span class="tag" style="background:#EA580C">n8n</span></td><td>Runs the workflow</td><td><span class="confirm">CONFIRM</span></td></tr>
+    <tr><td><span class="tag" style="background:#16A34A">Google Sheets</span></td><td>Stores the leads</td><td><span class="confirm">CONFIRM: sheet owner</span></td></tr>
+    <tr><td><span class="tag" style="background:#0284C7">Gmail</span></td><td>Sends confirmation emails</td><td><span class="confirm">CONFIRM: sending address</span></td></tr>
+    <tr><td><span class="tag" style="background:#7C3AED">Website form</span></td><td>Sends enquiries to the webhook</td><td><span class="confirm">CONFIRM: website owner</span></td></tr>
+  </table>
+</section>
+
+<section style="--c: var(--sky)">
+  <h2>5. Setup instructions</h2>
+  <ol class="steps">
+    <li>Install n8n using Docker or n8n Cloud. Check the n8n installation guide for the current version.<span class="expect">Expected: the n8n editor opens in a browser.</span></li>
+    <li>Create a new workflow and name it "Website Lead Capture".<span class="expect">Expected: an empty canvas.</span></li>
+    <li>Add a Webhook node. Set HTTP Method to POST. Copy the Test URL and the Production URL.<span class="expect">Expected: both URLs are shown in the node.</span></li>
+    <li>Add an If node after the Webhook. Condition: {{ $json.body.email }} is not empty.<span class="expect">Expected: the If node shows true and false outputs.</span></li>
+    <li>Connect the true output to Google Sheets. Choose "Append row", select the spreadsheet and the "Lead" sheet, and map the columns.<span class="expect">Expected: the node shows the mapped fields.</span></li>
+    <li>Connect a Gmail node after Sheets. Choose "Send a message". Set To to the email from the Webhook body. Set the Subject to "Thank you for your enquiry". Use the name from the Webhook node in the message.<span class="expect">Expected: the preview shows the sender's name in the greeting.</span></li>
+    <li>Sign in to Google Sheets and Gmail with the owner's accounts. Never share a password in chat or in this document.<span class="expect">Expected: both credentials show as connected.</span></li>
+    <li>Click Execute workflow and send a test enquiry with sample data.<span class="expect">Expected: a new row appears in the sheet, and a confirmation email arrives.</span></li>
+    <li>Publish (activate) the workflow when testing passes.<span class="expect">Expected: the production URL accepts enquiries.</span></li>
+  </ol>
+</section>
+
+<section style="--c: var(--rose)">
+  <h2>6. Deployment</h2>
+  <p class="note"><strong>Current state:</strong> n8n runs on a Windows laptop with Docker, reached through a temporary ngrok address. This is for demos only and is not suitable for the client.</p>
+  <h3>Recommended options (choose one)</h3>
+  <div class="grid">
+    <div class="card" style="background:linear-gradient(135deg,#4F46E5,#6366F1)">
+      <h4>Option A: n8n Cloud</h4>
+      <p>Lowest effort. n8n hosts and updates it. Check the current plan price on the n8n pricing page.</p>
+    </div>
+    <div class="card" style="background:linear-gradient(135deg,#0D9488,#10B981)">
+      <h4>Option B: Self-hosted VPS</h4>
+      <p>Lower running cost, more maintenance. Needs a domain, HTTPS with a reverse proxy, and regular backups.</p>
+    </div>
+  </div>
+  <h3>Before go-live</h3>
+  <ul class="checklist">
+    <li><input type="checkbox">Use a permanent domain with HTTPS.</li>
+    <li><input type="checkbox">Set the website form to the Production URL, not the Test URL.</li>
+    <li><input type="checkbox">Confirm the workflow is active.</li>
+    <li><input type="checkbox">Restrict CORS to the client's website domain (the demo allows all origins).</li>
+  </ul>
+</section>
+
+<section style="--c: var(--green)">
+  <h2>7. Credentials list</h2>
+  <p style="font-size:14px;color:var(--muted)">Names only. Secret values are never stored in this document.</p>
+  <table>
+    <tr><th>Credential</th><th>Type</th><th>Owner</th></tr>
+    <tr><td>Google Sheets account</td><td>OAuth</td><td><span class="confirm">CONFIRM</span></td></tr>
+    <tr><td>Gmail account</td><td>OAuth</td><td><span class="confirm">CONFIRM</span></td></tr>
+    <tr><td>Webhook Production URL: <code>{{WEBHOOK_PRODUCTION_URL}}</code></td><td>URL</td><td><span class="confirm">CONFIRM: website owner</span></td></tr>
+    <tr><td>Google Sheet ID: <code>{{SHEET_ID}}</code></td><td>ID</td><td><span class="confirm">CONFIRM</span></td></tr>
+  </table>
+</section>
+
+<section style="--c: var(--indigo)">
+  <h2>8. Testing results</h2>
+  <p class="legend"><span class="pass">PASSED</span> was run and observed <span class="todo">NOT TESTED</span> still to do</p>
+  <table>
+    <tr><th>Test</th><th>Sample data</th><th>Status</th><th>Result</th></tr>
+    <tr><td>Form submission through the test webhook</td><td>Test name, email, phone, message</td><td><span class="pass">PASSED</span></td><td>Row added with Status "New". Confirmation email arrived.</td></tr>
+    <tr><td>Greeting uses the sender's name</td><td>Same test</td><td><span class="pass">PASSED</span></td><td>Passed after a fix. Before the fix, the greeting was blank.</td></tr>
+    <tr><td>Empty email check</td><td>n/a</td><td><span class="todo">NOT TESTED</span></td><td>&nbsp;</td></tr>
+    <tr><td>Production webhook URL</td><td>n/a</td><td><span class="todo">NOT TESTED</span></td><td>&nbsp;</td></tr>
+    <tr><td>Duplicate submissions</td><td>n/a</td><td><span class="todo">NOT TESTED</span></td><td>&nbsp;</td></tr>
+    <tr><td>Failure notification (Sheets or Gmail fails)</td><td>n/a</td><td><span class="todo">NOT TESTED</span></td><td>&nbsp;</td></tr>
+  </table>
+  <p style="font-size:13px;color:var(--muted)">Screenshots and the test sheet are kept by the developer. <span class="confirm">CONFIRM: whether they are shared with the client</span></p>
+</section>
+
+<section style="--c: var(--amber)">
+  <h2>9. Error handling</h2>
+  <div class="grid">
+    <div class="card" style="background:#E11D48"><h4>Webhook not reached</h4><p>The website shows "could not be sent". The lead is not saved.</p></div>
+    <div class="card" style="background:#D97706"><h4>Email is empty</h4><p>The workflow stops at the If node. Nothing is saved or sent.</p></div>
+    <div class="card" style="background:#7C3AED"><h4>Sheets step fails</h4><p>The confirmation is not sent. Check the execution in n8n, fix the cause, and resubmit.</p></div>
+  </div>
+  <p style="font-size:14px;margin-top:12px">No error alerts or automatic retry are configured. <span class="confirm">CONFIRM: whether the client wants one added</span></p>
+</section>
+
+<section style="--c: var(--teal)">
+  <h2>10. Maintenance</h2>
+  <div class="grid">
+    <div class="card" style="background:#0D9488"><h4>Monthly</h4><p>Check failed runs in Executions. Check the Google and Gmail connections. Archive old sheet rows if needed.</p></div>
+    <div class="card" style="background:#4F46E5"><h4>Backups</h4><p>Export the workflow as JSON after every change. Back up the n8n data volume if self-hosted. <span class="confirm">CONFIRM: schedule</span></p></div>
+    <div class="card" style="background:#D97706"><h4>Updates</h4><p>Test any n8n update on a copy of the workflow before updating the live instance.</p></div>
+  </div>
+</section>
+
+<section style="--c: var(--violet)">
+  <h2>11. Troubleshooting</h2>
+  <table>
+    <tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr>
+    <tr><td>Website shows "Failed to fetch"</td><td>Webhook unreachable, or CORS blocks the request</td><td>Check the workflow is active and the URL is the production one. Check the CORS setting.</td></tr>
+    <tr><td>No row in the sheet</td><td>Workflow inactive, or the email was empty</td><td>Open Executions in n8n and read the last run.</td></tr>
+    <tr><td>Greeting is blank</td><td>Gmail message does not read the name from the Webhook node</td><td>Check the Gmail message expression.</td></tr>
+    <tr><td>Test URL stops working</td><td>Test URL works only while Execute workflow is running</td><td>Use the Production URL with the workflow active.</td></tr>
+    <tr><td>Gmail step fails</td><td>Gmail connection expired or revoked</td><td>Reconnect the Gmail credential.</td></tr>
+  </table>
+</section>
+
+<section style="--c: var(--rose)">
+  <h2>12. Limitations and out of scope</h2>
+  <ul>
+    <li>No duplicate detection. Resubmitting the same enquiry adds another row.</li>
+    <li>Only checks that the email is not empty. Email and phone formats are not validated.</li>
+    <li>The confirmation email is plain text with no business branding.</li>
+    <li>CORS is open to all origins for testing. It must be restricted before go-live.</li>
+    <li>No CRM sync, follow-up sequence, or reply handling.</li>
+    <li>No error alerts or automatic retries.</li>
+    <li><span class="confirm">CONFIRM: other items agreed with the client</span></li>
+  </ul>
+</section>
+
+<section style="--c: var(--green)">
+  <h2>13. Handover checklist</h2>
+  <ul class="checklist">
+    <li><input type="checkbox">Client confirms the business problem and this solution</li>
+    <li><input type="checkbox">Owner of the n8n instance is named</li>
+    <li><input type="checkbox">Owner of each Google and Gmail account is named</li>
+    <li><input type="checkbox">Production webhook URL is set in the website form</li>
+    <li><input type="checkbox">CORS is restricted to the client's domain</li>
+    <li><input type="checkbox">Workflow is active</li>
+    <li><input type="checkbox">Test rows are removed from the sheet</li>
+    <li><input type="checkbox">Workflow JSON export is delivered</li>
+    <li><input type="checkbox">Client has read the limitations section</li>
+  </ul>
+</section>
+
+<section style="--c: var(--sky)">
+  <h2>Reader check (self-review)</h2>
+  <p style="font-size:14px">This is a self-check, not a test by a fresh reader. Give this document to someone who has not seen the project and ask:</p>
+  <ol>
+    <li>How do I change the sheet the leads go to? <em>(Section 3, step 3, and section 7)</em></li>
+    <li>What do I do if the confirmation email does not arrive? <em>(Section 11)</em></li>
+    <li>What is not included in this version? <em>(Section 12)</em></li>
+  </ol>
+</section>
+
+</main>
+</body>
+</html>
