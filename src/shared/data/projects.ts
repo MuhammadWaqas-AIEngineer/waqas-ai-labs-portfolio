@@ -2,6 +2,7 @@ import { asset } from "@/shared/asset";
 export type Project = {
     title: string;
     image: string;
+    video?: string;
     tags: string[];
     problem: string;
     solution: string;
@@ -10,13 +11,15 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
     {
-        title: "Automated Lead Capture & Outreach System",
+        title: "Website Lead Capture Workflow (n8n Demo)",
         image: asset("/assets/imgs/tech/leads.svg"),
-        tags: ["n8n", "Webhooks", "Email Automation", "CRM Sync"],
-        problem: "New leads arrived from forms and messages, then waited on manual copy-paste and follow-up.",
+        video: asset("/assets/videos/lead-capture-demo.mp4"),
+        tags: ["n8n", "Webhooks", "Google Sheets", "Gmail"],
+        problem: "Website enquiries needed manual copy-paste into a sheet, and nobody confirmed receipt to the sender.",
         solution:
-            "An n8n pipeline captures each lead through a webhook, syncs it to the CRM, and triggers automated email notifications and outreach.",
-        outcome: "Every inquiry is captured, logged, and followed up without manual work.",
+            "An n8n workflow receives each enquiry through a webhook, checks that an email address is present, saves the lead as a new Google Sheets row, and sends an automatic confirmation email.",
+        outcome:
+            "Tested end to end with sample data: each lead is saved and confirmed automatically. Built as a practice project, not a client delivery.",
     },
     {
         title: "AI Workspace Assistant via MCP",
