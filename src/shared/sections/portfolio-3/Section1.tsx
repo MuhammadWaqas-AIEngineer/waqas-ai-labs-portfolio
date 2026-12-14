@@ -60,14 +60,27 @@ export default function Section1() {
                                     </div>
                                     <div className="card_case__studies-right">
                                         <div className="card_case__studies-thumb anim-zoomin">
-                                            <img
-                                                src={project.image}
-                                                alt={project.title}
-                                                width={800}
-                                                height={600}
-                                                className="w-100 h-100"
-                                                loading="lazy"
-                                            />
+                                            {project.video ? (
+                                                <video
+                                                    src={project.video}
+                                                    poster={project.image}
+                                                    className="w-100 h-100"
+                                                    controls
+                                                    muted
+                                                    playsInline
+                                                    preload="metadata"
+                                                    aria-label={`${project.title} demo video`}
+                                                />
+                                            ) : (
+                                                <img
+                                                    src={project.image}
+                                                    alt={project.title}
+                                                    width={800}
+                                                    height={600}
+                                                    className="w-100 h-100"
+                                                    loading="lazy"
+                                                />
+                                            )}
                                         </div>
                                     </div>
                                 </div>
