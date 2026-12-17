@@ -24,14 +24,15 @@ export const PROJECTS: Project[] = [
             "Tested end to end with sample data: each lead is saved and confirmed automatically. Built as a practice project, not a client delivery.",
     },
     {
-        title: "AI Workspace Assistant via MCP",
+        title: "AI Agent with an MCP Tool (n8n Demo)",
         image: asset("/assets/imgs/tech/agents.svg"),
-        tags: ["Claude", "MCP", "Google Workspace"],
-        problem:
-            "Answers lived across documents, email, and spreadsheets, so finding and acting on them meant constant context-switching.",
+        video: asset("/assets/videos/mcp-agent-demo.mp4"),
+        tags: ["n8n", "AI Agent", "MCP", "Ollama"],
+        problem: "AI assistants are more useful when they can call tools, but connecting each tool one by one is slow.",
         solution:
-            "Claude connected to Google Workspace resources through MCP, so the assistant can read and work with real company data.",
-        outcome: "One AI assistant that can look things up and act across the workspace on request.",
+            "An n8n AI agent runs a local Ollama model and calls a tool through the Model Context Protocol (MCP). A second n8n workflow acts as the MCP server and offers a Calculator tool.",
+        outcome:
+            "Tested with a sample question: the agent called the tool and replied correctly. This is a small practice demo with one simple tool, not a client system.",
     },
     {
         title: "Automated Video-to-Content Pipeline",
