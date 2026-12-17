@@ -34,6 +34,15 @@ export const PROJECTS: Project[] = [
         outcome: "One AI assistant that can look things up and act across the workspace on request.",
     },
     {
+        title: "How Client Automation Work Is Delivered",
+        image: asset("/assets/imgs/tech/workflow.svg"),
+        video: asset("/assets/videos/client-delivery-process-silent.mp4"),
+        tags: ["Process", "n8n", "Client Handover"],
+        problem: "Clients often do not know what happens between their first message and a working automation.",
+        solution: "A simple six-step process: enquiry, scope, build, test, handover and support.",
+        outcome: "A clear, repeatable process. This shows how the work is done, not a client result.",
+    },
+    {
         title: "Automated Video-to-Content Pipeline",
         image: asset("/assets/imgs/tech/pipeline.svg"),
         tags: ["AI Transcription", "Content Repurposing", "Multi-platform"],
