@@ -37,6 +37,7 @@ export const PROJECTS: Project[] = [
     {
         title: "AI Workspace Assistant via MCP",
         image: asset("/assets/imgs/tech/agents.svg"),
+        video: asset("/assets/videos/mcp-explainer-silent.mp4"),
         tags: ["Claude", "MCP", "Google Workspace"],
         problem:
             "Answers lived across documents, email, and spreadsheets, so finding and acting on them meant constant context-switching.",
