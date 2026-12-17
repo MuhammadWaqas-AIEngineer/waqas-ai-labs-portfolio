@@ -26,6 +26,7 @@ export const PROJECTS: Project[] = [
     {
         title: "AI Lead Qualification with Local LLM (n8n + Ollama)",
         image: asset("/assets/imgs/tech/agents.svg"),
+        video: asset("/assets/videos/lead-capture-explainer-silent.mp4"),
         tags: ["n8n", "Ollama", "Local LLM", "Webhooks"],
         problem: "Every website enquiry needed a person to read it and decide how urgent it was before anyone replied.",
         solution:
