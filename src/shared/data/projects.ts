@@ -35,12 +35,14 @@ export const PROJECTS: Project[] = [
             "Tested with a sample question: the agent called the tool and replied correctly. This is a small practice demo with one simple tool, not a client system.",
     },
     {
-        title: "Automated Video-to-Content Pipeline",
+        title: "Video-to-Content Drafts (n8n Practice Demo)",
         image: asset("/assets/imgs/tech/pipeline.svg"),
-        tags: ["AI Transcription", "Content Repurposing", "Multi-platform"],
-        problem: "Turning each video into posts for multiple platforms was slow, repetitive manual work.",
+        video: asset("/assets/videos/video-to-content-demo.mp4"),
+        tags: ["n8n", "Whisper", "Ollama", "Content Drafts"],
+        problem: "Turning one short video into posts for several platforms is slow, repetitive manual work.",
         solution:
-            "AI transcription feeds an automated workflow that repurposes one video into content for each platform.",
-        outcome: "One recording becomes a full set of platform-ready content with minimal manual effort.",
+            "An n8n workflow receives a video, turns the speech into text with a local Whisper server, and asks a small local model (qwen2.5:3b through Ollama) to write LinkedIn, Facebook and WhatsApp drafts.",
+        outcome:
+            "Tested on one short video: the workflow returns drafts and a status that says a human must review before posting. Nothing is posted automatically. A small model can add small details, so every draft needs review. This is a practice demo, not a client system.",
     },
 ];
