@@ -77,6 +77,9 @@ export default function Section1() {
                                                     poster={project.image}
                                                     className="w-100 h-100"
                                                     controls
+                                                    controlsList="nodownload noplaybackrate"
+                                                    disablePictureInPicture
+                                                    onContextMenu={(e) => e.preventDefault()}
                                                     muted
                                                     playsInline
                                                     preload="metadata"
